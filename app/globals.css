@@ -1,0 +1,97 @@
+/* LemmePlug: field green, maize yellow, red accent. System fonts only (zero font bytes). Light by default. */
+:root{color-scheme:light;--bg:#fff;--card:#f4f6f2;--ink:#121512;--mute:#5a625b;--g:#0b7a3b;--y:#ffcf1f;--r:#d62828;--line:#dfe4dc;--gbg:#eef8f1;--warn:#fff3c2;--warnink:#6b5200}
+:root[data-theme=dark]{color-scheme:dark;--bg:#0f1411;--card:#18201b;--ink:#eef2ec;--mute:#a3ada5;--g:#2fae63;--line:#2a332d;--gbg:#13261a;--warn:#3a3110;--warnink:#ffd95a}
+@media (prefers-color-scheme:dark){:root[data-theme=system]{color-scheme:dark;--bg:#0f1411;--card:#18201b;--ink:#eef2ec;--mute:#a3ada5;--g:#2fae63;--line:#2a332d;--gbg:#13261a;--warn:#3a3110;--warnink:#ffd95a}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;overflow-x:clip}
+a{color:var(--g)}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer}
+:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.app{max-width:1040px;margin:0 auto;padding-bottom:88px}
+header.top{position:sticky;top:0;z-index:5;background:#0b7a3b;color:#fff;padding:10px 16px 12px}
+.bar{display:flex;align-items:center;gap:8px;max-width:1040px;margin:0 auto}
+.logo{font-weight:800;font-size:21px;letter-spacing:-.02em;flex:1;color:#fff;text-decoration:none}
+.logo b{color:var(--y)}
+.pill{border:0;border-radius:999px;padding:8px 12px;min-height:40px;background:rgba(255,255,255,.16);color:#fff;font-size:14px;white-space:nowrap;text-decoration:none;display:inline-flex;align-items:center}
+.searchform{margin:10px auto 0;display:flex;gap:8px;max-width:1040px}
+.searchform input{flex:1;border:0;border-radius:10px;padding:11px 12px;font-size:16px;background:#fff;color:#111}
+.searchform button{border:0;border-radius:10px;background:var(--y);color:#111;font-weight:700;padding:0 16px}
+.flag{height:6px;background:linear-gradient(90deg,#0b7a3b 0 25%,var(--y) 25% 50%,var(--r) 50% 75%,#111 75%)}
+main{padding:14px 16px}
+h1{font-size:26px;line-height:1.15;margin:6px 0 6px;text-wrap:balance}
+h2{font-size:19px;margin:22px 0 8px}
+.sub,.mute{color:var(--mute);font-size:14px}
+.sub{margin:0 0 12px}
+.cats{display:flex;gap:8px;overflow-x:auto;padding-bottom:6px;scrollbar-width:none}
+.chip{flex:none;border:1px solid var(--line);background:var(--bg);border-radius:999px;padding:8px 14px;min-height:40px;font-size:14px;color:var(--ink);text-decoration:none;display:inline-flex;align-items:center}
+.chip.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.filters select,.filters input{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:8px 10px;min-height:42px;font-size:15px}
+.filters input{width:100px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin-top:10px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.card{background:var(--card);border-radius:14px;overflow:hidden;display:flex;flex-direction:column;position:relative;color:var(--ink);text-decoration:none}
+.art{aspect-ratio:4/3;display:block;width:100%;object-fit:cover;background:var(--card)}
+.tag{position:absolute;left:6px;top:6px;background:var(--r);color:#fff;font-size:12px;font-weight:700;border-radius:6px;padding:2px 6px}
+.info{padding:8px 10px 10px;display:flex;flex-direction:column;gap:2px;flex:1}
+.name{font-size:14px;font-weight:600;line-height:1.25}
+.seller{font-size:12px;color:var(--mute)}
+.stars{color:#e0a100;font-size:13px;white-space:nowrap}
+.price{font-weight:800;font-size:17px;white-space:nowrap}
+.was{text-decoration:line-through;color:var(--mute);font-size:13px;font-weight:400;margin-left:4px}
+.zig{font-size:12px;color:var(--mute);white-space:nowrap}
+.btn{border:0;border-radius:12px;min-height:48px;padding:12px 16px;font-weight:700;font-size:16px;background:var(--g);color:#fff;display:inline-block;text-align:center;text-decoration:none}
+.btn.full{width:100%;display:block}
+.btn.y{background:var(--y);color:#111}
+.btn.ghost{background:transparent;border:2px solid var(--line);color:var(--ink)}
+.btn.red{background:var(--r)}
+.btn.sm{min-height:38px;padding:7px 12px;font-size:14px;border-radius:10px}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.spread{display:flex;justify-content:space-between;gap:10px;align-items:center}
+.box{background:var(--card);border-radius:14px;padding:14px;margin:12px 0}
+.note{background:var(--warn);color:var(--warnink);border-radius:10px;padding:10px 12px;font-size:14px;margin:10px 0}
+.ok{background:var(--gbg);color:var(--ink);border-left:4px solid var(--g);border-radius:10px;padding:10px 12px;margin:10px 0}
+.err{background:#fde8e8;color:#8a1111;border-radius:10px;padding:10px 12px;margin:10px 0}
+.deal{background:var(--y);color:#111;border-radius:14px;padding:14px;margin:12px 0}
+.deal b{font-size:18px;display:block}
+form.stack{display:flex;flex-direction:column;gap:12px;max-width:520px}
+label{font-size:14px;font-weight:600;display:flex;flex-direction:column;gap:4px}
+label.inline{flex-direction:row;align-items:center;gap:8px;font-weight:400}
+input[type=text],input[type=tel],input[type=email],input[type=number],input[type=url],input:not([type]),select,textarea{border:1px solid var(--line);background:var(--bg);border-radius:10px;padding:10px 12px;font-size:16px;font-weight:400}
+textarea{min-height:90px}
+.line{display:flex;gap:10px;align-items:center;padding:10px 0;border-bottom:1px solid var(--line)}
+.line img{width:64px;height:48px;object-fit:cover;border-radius:8px;flex:none}
+.line .grow{flex:1}
+table{width:100%;border-collapse:collapse;font-size:14px}
+th,td{text-align:left;padding:8px 6px;border-bottom:1px solid var(--line);vertical-align:top}
+.status{display:inline-block;border-radius:999px;padding:2px 10px;font-size:12px;font-weight:700;background:var(--card);border:1px solid var(--line)}
+.status.paid,.status.held{background:#fff3c2;color:#6b5200;border-color:#f0d878}
+.status.shipped{background:#dbeafe;color:#1e3a8a;border-color:#bfdbfe}
+.status.delivered,.status.completed,.status.released,.status.approved{background:#dcfce7;color:#14532d;border-color:#bbf7d0}
+.status.disputed,.status.refunded,.status.cancelled,.status.rejected{background:#fee2e2;color:#7f1d1d;border-color:#fecaca}
+.tabs{position:fixed;bottom:0;left:0;right:0;z-index:6;background:var(--bg);border-top:1px solid var(--line);display:flex;justify-content:center}
+.tabs a{flex:1;max-width:140px;text-align:center;padding:8px 2px 10px;color:var(--mute);text-decoration:none;font-size:12px;font-weight:600;position:relative}
+.tabs a span.i{display:block;font-size:20px;line-height:24px}
+.badge{position:absolute;top:4px;left:calc(50% + 6px);background:var(--r);color:#fff;border-radius:999px;font-size:11px;min-width:18px;padding:0 5px}
+.gallery{display:grid;grid-template-columns:1fr;gap:8px}
+.gallery img{width:100%;border-radius:14px;aspect-ratio:4/3;object-fit:cover;background:var(--card)}
+@media(min-width:800px){.pdp{display:grid;grid-template-columns:1.1fr 1fr;gap:24px}}
+.chat{display:flex;flex-direction:column;gap:6px;max-height:340px;overflow:auto;padding:8px;background:var(--card);border-radius:12px}
+.bubble{max-width:80%;padding:8px 10px;border-radius:12px;background:var(--bg);font-size:14px}
+.bubble.me{align-self:flex-end;background:var(--gbg)}
+.timeline{list-style:none;padding:0;margin:0;font-size:14px}
+.timeline li{padding:6px 0 6px 18px;border-left:2px solid var(--line);position:relative}
+.timeline li::before{content:"";position:absolute;left:-6px;top:12px;width:10px;height:10px;border-radius:50%;background:var(--g)}
+.kpis{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
+@media(min-width:700px){.kpis{grid-template-columns:repeat(4,1fr)}}
+.kpi{background:var(--card);border-radius:12px;padding:12px}
+.kpi b{display:block;font-size:22px}
+.outbox .msg{white-space:pre-wrap;font-size:14px;border-radius:12px;padding:10px 12px;margin:6px 0}
+.outbox .whatsapp{background:#dcf8c6;color:#111}
+.outbox .email{background:#eef2fb;color:#111}
+.outbox .sms{background:#f3f4f6;color:#111}
+/* Low-data mode: no photos in lists (lazy images that are display:none are never downloaded); product page still shows them. */
+:root[data-low-data=true] .card img.art{display:none}
+:root[data-low-data=true] .card .tag{position:static;align-self:flex-start;margin:8px 0 0 10px}
+@media print{header.top,.tabs,.flag,form,a,button{display:none!important}.box{background:none}}

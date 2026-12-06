@@ -1,0 +1,29 @@
+{
+  "name": "lemmeplug",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "db:migrate": "node scripts/migrate.mjs",
+    "db:seed": "node scripts/seed.mjs",
+    "test": "node --test tests/"
+  },
+  "dependencies": {
+    "next": "16.5.0",
+    "nodemailer": "^10.6.4",
+    "pg": "^8.23.1",
+    "react": "latest",
+    "react-dom": "latest"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "@types/nodemailer": "latest",
+    "@types/pg": "latest",
+    "@types/react": "latest",
+    "@types/react-dom": "latest",
+    "playwright": "^1.63.0",
+    "typescript": "latest"
+  }
+}
