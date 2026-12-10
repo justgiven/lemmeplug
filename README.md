@@ -1,11 +1,20 @@
 # LemmePlug
 
+![Next.js](https://img.shields.io/badge/Next.js-16-000000?logo=nextdotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?logo=react&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?logo=postgresql&logoColor=white)
+![Playwright](https://img.shields.io/badge/Tested_with-Playwright-2EAD33?logo=playwright&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-installable-5A0FC8?logo=pwa&logoColor=white)
+
+**Live site:** [lemmeplug.vercel.app](https://lemmeplug.vercel.app)
+
 LemmePlug is an early-stage online marketplace for Zimbabwe. Many verified sellers list their products, buyers pay for items from several sellers in one checkout, and the money is held in escrow until the buyer confirms delivery. It is a launch version (MVP): the core buying, selling and admin flows work, and connecting real payment and messaging accounts needs only configuration.
 
 ## Built with
 
 - **Next.js 16** (App Router and server actions): pages and all server-side logic in one app
-- **TypeScript**: typed code across pages, actions and the `lib/` modules
+- **React and TypeScript**: the user interface and typed code across pages, actions and the `lib/` modules
 - **PostgreSQL** with plain SQL (no ORM): 22 tables covering users, sellers, listings, orders, escrow and payouts
 - **Paynow**: EcoCash, OneMoney, InnBucks and card payments
 - **WhatsApp Cloud API, SMTP email and Africa's Talking SMS**: order notifications
